@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>QuickBite Home</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+/* Featured Section */
+
+.featured{
+    padding:60px 8%;
+}
+
+.featured h2{
+    text-align:center;
+    color:#ff2f6b;
+    margin-bottom:40px;
+}
+
+/* Featured Grid */
+
+.featured-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Featured Card */
+
+.feature-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 6px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.feature-body{
+    padding:20px;
+    text-align:center;
+}
+
+.feature-body h3{
+    color:#333;
+}
+
+.feature-body p{
+    font-size:14px;
+    margin-top:10px;
+    color:#666;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="logo">QuickBite</div>
+
+<div>
+<a href="home.html">Home</a>
+<a href="product.html">Products</a>
+<a href="order.html">Order</a>
+<a href="contact.html">Contact</a>
+
+
+<a href="index.html" 
+   style="margin-left:20px; background:#ff2f6b; color:white; padding:8px 15px; border-radius:20px; text-decoration:none;">
+   Logout
+</a>
+
+</div>
+</nav>
+
+
+
+<section class="hero">
+<div>
+<h1>Delicious Food Delivered Fast</h1>
+<p>Fresh • Hot • Premium Taste</p>
+<a class="btn" href="product.html">View Menu</a>
+</div>
+</section>
+
+
+
+<section class="section" style="text-align:center">
+<h2 class="title">Welcome to QuickBite Restaurant</h2>
+
+<p style="max-width:700px;margin:auto;line-height:1.8;">
+QuickBite is a premium restaurant ordering system prototype designed for thesis demonstration.
+This website showcases modern UI design, product catalog display, and order simulation form.
+</p>
+</section>
+
+
+
+<section class="featured">
+
+<h2>⭐ Featured Products</h2>
+
+<div class="featured-grid">
+
+<div class="feature-card">
+<img src="image/burger.jpg">
+<div class="feature-body">
+<h3>Classic Burger</h3>
+<p>Grilled premium beef burger</p>
+</div>
+</div>
+
+<div class="feature-card">
+<img src="image/pizza.jpg">
+<div class="feature-body">
+<h3>Italian Pizza</h3>
+<p>Cheesy premium pizza</p>
+</div>
+</div>
+
+<div class="feature-card">
+<img src="image/pasta.jpg">
+<div class="feature-body">
+<h3>Creamy Pasta</h3>
+<p>Rich creamy pasta flavor</p>
+</div>
+</div>
+
+<div class="feature-card">
+<img src="image/beverages.jpg">
+<div class="feature-body">
+<h3>Cold Drinks</h3>
+<p>Refreshing beverages</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer style="text-align:center;padding:25px;background:#111;color:white;margin-top:60px;">
+<div>
+    <h4>QuickBite</h4>
+    <p>Email: quickbite@gmail.com</p>
+    <p>Phone: +63 900 123 4567</p>
+    <p>QuickBite © 2026 | All Rights Reserved</p>
+    <p>SANDAGAN JERALD - ECOLIN CHRISTIAN - CALPITO JOHN VINCENT </p>
+</div> 
+</footer>
+
+</body>
+</html>
